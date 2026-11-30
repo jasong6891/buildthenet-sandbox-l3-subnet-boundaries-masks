@@ -1,4 +1,4 @@
-# Sandbox lesson 3: Subnet Boundaries & Masks
+# Sandbox lesson 3: Subnet Boundaries & Masks + vlan configurations of SALES and IT departments
 
 _Level: Beginner — BuildTheNet 3D Sandbox_
 
